@@ -1,0 +1,29 @@
+{
+  "name": "client",
+  "version": "0.0.1",
+  "description": "NextJS server side rendered front-end app for the tick-it project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next",
+    "build": "next build",
+    "start": "next start",
+    "start:prod": "npm run build && npm run start"
+  },
+  "keywords": [
+    "clinet",
+    "front-end",
+    "nextjs",
+    "react"
+  ],
+  "author": "Mateusz Pyzowski",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^0.21.2",
+    "bootstrap": "^4.5.1",
+    "next": "^12.1.0",
+    "prop-types": "^15.8.1",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-stripe-checkout": "^2.6.3"
+  }
+}
